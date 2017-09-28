@@ -8,8 +8,7 @@ cd Redux
 ./gradlew :reduxCore:build
 ```
 
-In result you will get AAR file.
-Also you need to add dependency of RxJava2 in your project:
+In result you are able to add generated AAR file to you project. Also you need to add dependency of RxJava:
 
 ```
 compile 'io.reactivex.rxjava2:rxjava:2.0.8'
