@@ -1,4 +1,4 @@
-# Building
+## Building
 
 To check out and build the Redux source, issue the following commands:
 
